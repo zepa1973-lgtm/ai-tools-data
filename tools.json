@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Leonardo AI",
+    "category": "Bildgenerierung",
+    "isFree": true,
+    "url": "https://leonardo.ai"
+  },
+  {
+    "name": "Runway",
+    "category": "Videogenerierung",
+    "isFree": false,
+    "url": "https://runwayml.com"
+  },
+  {
+    "name": "Synthesia",
+    "category": "Video mit Ton",
+    "isFree": false,
+    "url": "https://www.synthesia.io"
+  }
+]
